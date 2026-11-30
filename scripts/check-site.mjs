@@ -38,6 +38,9 @@ for (const w of IDX.weeks) {
       if (!b.includes("Back to Freshwater Phonics")) err(`${w.book.file}: no "Back to Freshwater Phonics" link`);
       const bad = b.match(/\b(smed|smoo|bear|silly|spell|witch|nonsense) word\b/i);
       if (bad) err(`${w.book.file}: made-up words are called "${bad[0]}"; they must be "alien word"`);
+      // a script that does not parse leaves the whole game blank, so check every inline script
+      try { JSON.parse((b.match(/<script id="book-data" type="application\/json">([\s\S]*?)<\/script>/) || [])[1]); } catch (e) { err(`${w.book.file}: book data does not parse (${e.message}); the game would be blank`); }
+      for (const m of b.matchAll(/<script>([\s\S]*?)<\/script>/g)) { try { new Function(m[1]); } catch (e) { err(`${w.book.file}: script error (${e.message}); the game would be blank`); } }
     }
   }
 }
