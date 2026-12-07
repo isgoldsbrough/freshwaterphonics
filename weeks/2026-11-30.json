@@ -1,11 +1,9 @@
 {
   "weekOf": "2026-11-30",
-  "status": "expected",
-  "expectedFrom": "littlewandle",
-  "note": "No new sounds this week. It is last week's sh, th, ng and nk again, now in words with an s on the end (ships, rings). School hasn't named this week's sounds, and this is what comes next in Little Wandle's order.",
+  "status": "confirmed",
   "label": "Week of 30 November",
   "className": "Reception · Little Wandle Phase 2",
-  "updated": "2026-11-27",
+  "updated": "2026-12-04",
   "nextUpdateExpected": "2026-12-04",
   "phonics": {
     "focus": [
@@ -58,24 +56,21 @@
         "trickyLetters": [
           1
         ],
-        "note": "The e says ee, like in he and she.",
-        "expected": true
+        "note": "The e says ee, like in he and she."
       },
       {
         "word": "me",
         "trickyLetters": [
           1
         ],
-        "note": "The e says ee, like in he and she.",
-        "expected": true
+        "note": "The e says ee, like in he and she."
       },
       {
         "word": "be",
         "trickyLetters": [
           1
         ],
-        "note": "The e says ee, like in he and she.",
-        "expected": true
+        "note": "The e says ee, like in he and she."
       },
       {
         "word": "she",
@@ -230,7 +225,7 @@
           {
             "label": "Newest sound",
             "min": 3,
-            "do": "No new sound this week in Little Wandle's order (school hasn't said yet): the new thing is an s on the end of a word. Today it's sh again. Show ship, then ships; shop, then shops.",
+            "do": "No new sound this week: the new thing is an s on the end of a word. Today it's sh again. Show ship, then ships; shop, then shops.",
             "say": "One ship. Two ships. Can you hear the s on the end?"
           },
           {
@@ -491,7 +486,7 @@
           {
             "label": "Newest sound",
             "min": 3,
-            "do": "No new sound this week in Little Wandle's order (school hasn't said yet): the new thing is an s on the end of a word. Today it's th again. Show moth, then moths; bath, then baths.",
+            "do": "No new sound this week: the new thing is an s on the end of a word. Today it's th again. Show moth, then moths; bath, then baths.",
             "say": "One moth. Two moths. Can you hear the s on the end?"
           },
           {
@@ -617,7 +612,7 @@
           {
             "label": "Newest sound",
             "min": 3,
-            "do": "No new sound this week in Little Wandle's order (school hasn't said yet): the new thing is an s on the end of a word. Today it's ng again. Show ring, then rings; song, then songs. In rings and bags, the s on the end says z, like in his and is.",
+            "do": "No new sound this week: the new thing is an s on the end of a word. Today it's ng again. Show ring, then rings; song, then songs. In rings and bags, the s on the end says z, like in his and is.",
             "say": "One ring. Two rings. Can you hear the end?"
           },
           {
@@ -809,7 +804,7 @@
           {
             "label": "Newest sound",
             "min": 3,
-            "do": "No new sound this week in Little Wandle's order (school hasn't said yet): the new thing is an s on the end of a word. Today it's nk again. Show wink, then winks; sink, then sinks.",
+            "do": "No new sound this week: the new thing is an s on the end of a word. Today it's nk again. Show wink, then winks; sink, then sinks.",
             "say": "nk, wink. nk, sink."
           },
           {
@@ -1034,7 +1029,7 @@
           {
             "label": "Every new sound",
             "min": 2,
-            "do": "sh, th, ng and nk on the review cards, then one ship, two ships for s on the end. Then the tricky words she, he, of and push, which school taught last week: show the word, say it, spot the tricky part, say it again. Then we, me and be, the next tricky words in Little Wandle's order (school hasn't named this week's yet).",
+            "do": "sh, th, ng and nk on the review cards, then one ship, two ships for s on the end. Then the tricky words she, he, of and push, which school taught last week: show the word, say it, spot the tricky part, say it again. Then we, me and be, this week's tricky words.",
             "say": "In she, he, we, me and be, the e says ee."
           },
           {
@@ -2401,7 +2396,7 @@
       "<b>Maths:</b> one more and one less, shown with counters, cubes and five frames.",
       "<b>Understanding the World:</b> more maps: the shapes and positions of features, a bird's eye view of the school, and their own maps with tissue paper features."
     ],
-    "thisWeekPhonics": "words with an s on the end (ships, rings), using sh, th, ng and nk again. No new sounds: school hasn't said yet, and this is next in Little Wandle's order",
+    "thisWeekPhonics": "words with an s on the end (ships, rings, bags), a review of this half term's sounds, and the tricky words we, me and be (from the 4 December update)",
     "asks": [
       {
         "text": "Egg cartons: if you have any at home, bring them in this week. They are for crocodile crafts.",
@@ -2421,7 +2416,7 @@
       }
     ],
     "standing": [
-      "<b>At home:</b> about 15 minutes of phonics and 10 of maths, including the stretch and challenge. School confirmed last week's sounds and tricky words, so home and school are in step. This week has no new sounds: each day takes one of the four again and adds an s on the end. Friday adds we, me and be, which are next in Little Wandle's order and not yet confirmed by school."
+      "<b>At home:</b> about 15 minutes of phonics and 10 of maths, including the stretch and challenge. School confirmed this week as the page ran it: no new sounds, words with an s on the end, and we, me and be on Friday."
     ],
     "term": {
       "theme": "Superheroes, people who help us",
@@ -2490,8 +2485,9 @@
     },
     {
       "week": "Autumn 2 week 5",
-      "graphemes": "words ending in s (expected)",
-      "state": "now"
+      "graphemes": "words ending in s, review",
+      "state": "now",
+      "tricky": "we, me, be"
     }
   ],
   "share": ""

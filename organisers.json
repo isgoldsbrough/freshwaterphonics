@@ -33,7 +33,7 @@
       "maths": [
         { "t": "Numbers 1 to 5", "done": "2026-11-16" },
         { "t": "Counting forwards and backwards" },
-        { "t": "Building numbers to 5" },
+        { "t": "Building numbers to 5", "done": "2026-11-30" },
         { "t": "One more and one less", "done": "2026-11-02" },
         { "t": "Circles and triangles", "done": "2026-11-09" },
         { "t": "Shapes with 4 sides" },

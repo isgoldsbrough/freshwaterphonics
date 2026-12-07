@@ -1,12 +1,39 @@
 {
-  "current": "2026-11-30",
+  "current": "2026-12-07",
   "break": {
     "from": "2026-10-17",
     "to": "2026-11-01",
     "label": "half term, 17 October to 1 November",
     "back": "2026-11-02"
   },
+  "breaks": [
+    {
+      "from": "2026-10-17",
+      "to": "2026-11-01",
+      "label": "half term, 17 October to 1 November",
+      "back": "2026-11-02"
+    },
+    {
+      "from": "2026-12-19",
+      "to": "2027-01-03",
+      "label": "Christmas holiday, 19 December to 3 January",
+      "back": "2027-01-04",
+      "name": "Christmas holiday",
+      "tab": "holiday",
+      "books": true,
+      "summary": "The whole autumn term in one place: every sound and tricky word so far, the book games, and the maths: the numbers 1 to 5, one more and one less, making numbers to 5, circles and triangles."
+    }
+  ],
   "weeks": [
+    {
+      "weekOf": "2026-12-07",
+      "label": "Week of 7 December",
+      "file": "2026-12-07.json",
+      "focus": [],
+      "tricky": null,
+      "maths": "making the numbers to 5 (home practice)",
+      "status": "review"
+    },
     {
       "weekOf": "2026-11-30",
       "label": "Week of 30 November",
@@ -17,9 +44,15 @@
         "ng",
         "nk"
       ],
-      "tricky": null,
+      "tricky": "we, me, be",
       "maths": "one more and one less, up to 5 (home practice)",
-      "status": "expected"
+      "status": "confirmed",
+      "book": {
+        "title": "Alan's Big, Scary Teeth",
+        "by": "Jarvis",
+        "file": "books/alans-big-scary-teeth.html",
+        "game": "How do they feel, first sounds in the jungle, read and spell words like log and fish, then making 5 and counting on."
+      }
     },
     {
       "weekOf": "2026-11-23",
@@ -118,7 +151,7 @@
         "title": "The Smeds and the Smoos",
         "by": "Julia Donaldson and Axel Scheffler",
         "file": "books/the-smeds-and-the-smoos.html",
-        "game": "Read and spell words from the story, real or Smed words, then count Smeds and Smoos up to doubles."
+        "game": "Read and spell words from the story, real or alien words, then count Smeds and Smoos up to doubles."
       }
     },
     {

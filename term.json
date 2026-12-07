@@ -1712,6 +1712,27 @@
         1
       ],
       "note": "The f says v."
+    },
+    {
+      "word": "we",
+      "trickyLetters": [
+        1
+      ],
+      "note": "The e says ee, like in he and she."
+    },
+    {
+      "word": "me",
+      "trickyLetters": [
+        1
+      ],
+      "note": "The e says ee, like in he and she."
+    },
+    {
+      "word": "be",
+      "trickyLetters": [
+        1
+      ],
+      "note": "The e says ee, like in he and she."
     }
   ],
   "maths": {
@@ -1723,6 +1744,7 @@
       "one more and one less, making 1, 2 and 3",
       "the numbers 4 and 5",
       "one more and one less, up to 5",
+      "making the numbers to 5",
       "circles, triangles and shapes with 4 sides (ready for when school starts them)"
     ],
     "questions": [
@@ -2244,6 +2266,18 @@
     "cups": [
       "c",
       "u",
+      "p",
+      "s"
+    ],
+    "zips": [
+      "z",
+      "i",
+      "p",
+      "s"
+    ],
+    "chips": [
+      "ch",
+      "i",
       "p",
       "s"
     ]

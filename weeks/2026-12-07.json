@@ -1,0 +1,2459 @@
+{
+  "weekOf": "2026-12-07",
+  "status": "review",
+  "note": "No new sounds this week. Every sound in Little Wandle's list for this half term has been taught, and school spent last week reviewing them. School hasn't said what this week is, so each day goes back over one group of this half term's sounds.",
+  "label": "Week of 7 December",
+  "className": "Reception · Little Wandle Phase 2",
+  "updated": "2026-12-04",
+  "nextUpdateExpected": "2026-12-11",
+  "phonics": {
+    "focus": [],
+    "taught": [
+      "s",
+      "a",
+      "t",
+      "p",
+      "i",
+      "n",
+      "m",
+      "d",
+      "g",
+      "o",
+      "c",
+      "k",
+      "ck",
+      "e",
+      "u",
+      "r",
+      "h",
+      "b",
+      "f",
+      "l",
+      "ff",
+      "ll",
+      "ss",
+      "j",
+      "v",
+      "w",
+      "x",
+      "y",
+      "z",
+      "zz",
+      "qu",
+      "ch",
+      "sh",
+      "th",
+      "ng",
+      "nk"
+    ],
+    "tricky": [
+      {
+        "word": "we",
+        "trickyLetters": [
+          1
+        ],
+        "note": "The e says ee, like in he and she."
+      },
+      {
+        "word": "me",
+        "trickyLetters": [
+          1
+        ],
+        "note": "The e says ee, like in he and she."
+      },
+      {
+        "word": "be",
+        "trickyLetters": [
+          1
+        ],
+        "note": "The e says ee, like in he and she."
+      },
+      {
+        "word": "she",
+        "trickyLetters": [
+          2
+        ],
+        "note": "The e says ee."
+      },
+      {
+        "word": "he",
+        "trickyLetters": [
+          1
+        ],
+        "note": "The e says ee, like in she."
+      },
+      {
+        "word": "of",
+        "trickyLetters": [
+          1
+        ],
+        "note": "The f says v."
+      },
+      {
+        "word": "push",
+        "trickyLetters": [
+          1
+        ],
+        "note": "The u is the tricky part in many accents, as in put."
+      },
+      {
+        "word": "go",
+        "trickyLetters": [
+          1
+        ],
+        "note": "The o says oh."
+      },
+      {
+        "word": "no",
+        "trickyLetters": [
+          1
+        ],
+        "note": "The o says oh, like in go."
+      },
+      {
+        "word": "to",
+        "trickyLetters": [
+          1
+        ],
+        "note": "The o says oo."
+      },
+      {
+        "word": "into",
+        "trickyLetters": [
+          3
+        ],
+        "note": "in, then to. The last o says oo, like in to."
+      },
+      {
+        "word": "and",
+        "trickyLetters": [
+          1,
+          2
+        ],
+        "note": "Each letter says its usual sound, but n and d sit together, which comes later. For now, learn it as a whole word."
+      },
+      {
+        "word": "has",
+        "trickyLetters": [
+          2
+        ],
+        "note": "The s says z, like in is and as."
+      },
+      {
+        "word": "his",
+        "trickyLetters": [
+          2
+        ],
+        "note": "The s says z, like in is and has."
+      },
+      {
+        "word": "her",
+        "trickyLetters": [
+          1,
+          2
+        ],
+        "note": "er is a sound to come."
+      },
+      {
+        "word": "as",
+        "trickyLetters": [
+          1
+        ],
+        "note": "The s says z, like in is."
+      },
+      {
+        "word": "put",
+        "trickyLetters": [
+          1
+        ],
+        "note": "The u is the tricky part in many accents. If it sounds just like it looks where you live, it isn't tricky."
+      },
+      {
+        "word": "pull",
+        "trickyLetters": [
+          1
+        ],
+        "note": "The u is the tricky part in many accents, as in put."
+      },
+      {
+        "word": "full",
+        "trickyLetters": [
+          1
+        ],
+        "note": "The u is the tricky part in many accents, as in pull."
+      },
+      {
+        "word": "I",
+        "trickyLetters": [
+          0
+        ],
+        "note": "One letter that says its own name."
+      },
+      {
+        "word": "is",
+        "trickyLetters": [
+          1
+        ],
+        "note": "The s says z."
+      },
+      {
+        "word": "the",
+        "trickyLetters": [
+          2
+        ],
+        "note": "The e says a quick uh."
+      }
+    ],
+    "days": {
+      "1": {
+        "name": "Mon",
+        "sound": null,
+        "review": [
+          "ff",
+          "ll",
+          "ss",
+          "j"
+        ],
+        "title": "Review: ff ll ss j",
+        "minutes": 10,
+        "blend": [
+          "bell",
+          "jug",
+          "puff",
+          "kiss",
+          "doll"
+        ],
+        "steps": [
+          {
+            "label": "Review sounds",
+            "min": 2,
+            "do": "Show ff, ll, ss and j one at a time. Your child says each sound, quick and pure. A wobbly one: say it together, then come back to it at the end. In ff, ll and ss, two letters make one sound.",
+            "say": "What sound is this?"
+          },
+          {
+            "label": "Blend",
+            "min": 3,
+            "do": "Robot talk first, with no letters, then Blend it: five words with dots and lines, then the same words without.",
+            "say": "b, e, ll. What word?"
+          },
+          {
+            "label": "Spell and write",
+            "min": 2,
+            "do": "Say bell. Your child says the sounds, then writes it on paper. Check it together, sound by sound: two l's at the end.",
+            "say": "Bell. What sounds can you hear?"
+          }
+        ],
+        "game": {
+          "type": "blendpick",
+          "say": "Tap each tile and say its sound. Say the word. Then tap the picture.",
+          "words": [
+            {
+              "word": "bell",
+              "segments": [
+                "b",
+                "e",
+                "ll"
+              ],
+              "distractors": [
+                {
+                  "word": "bed"
+                },
+                {
+                  "word": "bin"
+                }
+              ]
+            },
+            {
+              "word": "jet",
+              "segments": [
+                "j",
+                "e",
+                "t"
+              ],
+              "distractors": [
+                {
+                  "word": "net"
+                },
+                {
+                  "word": "jog"
+                }
+              ]
+            },
+            {
+              "word": "doll",
+              "segments": [
+                "d",
+                "o",
+                "ll"
+              ],
+              "distractors": [
+                {
+                  "word": "dog"
+                },
+                {
+                  "word": "duck"
+                }
+              ]
+            },
+            {
+              "word": "kiss",
+              "segments": [
+                "k",
+                "i",
+                "ss"
+              ],
+              "distractors": [
+                {
+                  "word": "kid"
+                },
+                {
+                  "word": "kit"
+                }
+              ]
+            },
+            {
+              "word": "hill",
+              "segments": [
+                "h",
+                "i",
+                "ll"
+              ],
+              "distractors": [
+                {
+                  "word": "hat"
+                },
+                {
+                  "word": "hen"
+                }
+              ]
+            }
+          ]
+        },
+        "stretch": {
+          "type": "segment",
+          "label": "Stretch: spell it with sounds",
+          "say": "Listen to the word. Tap its sounds in order.",
+          "words": [
+            {
+              "word": "bell",
+              "segments": [
+                "b",
+                "e",
+                "ll"
+              ]
+            },
+            {
+              "word": "jet",
+              "segments": [
+                "j",
+                "e",
+                "t"
+              ]
+            },
+            {
+              "word": "hill",
+              "segments": [
+                "h",
+                "i",
+                "ll"
+              ]
+            },
+            {
+              "word": "kiss",
+              "segments": [
+                "k",
+                "i",
+                "ss"
+              ]
+            }
+          ]
+        },
+        "challenge": {
+          "type": "blendpick",
+          "label": "Challenge: longer words, with a picture",
+          "say": "Five sounds in each word. Tap each tile, say the sounds, say the word. Then tap the picture.",
+          "paper": "say frogs; your child says every sound, then writes it.",
+          "words": [
+            {
+              "word": "frogs",
+              "pic": "frog",
+              "segments": [
+                "f",
+                "r",
+                "o",
+                "g",
+                "s"
+              ],
+              "distractors": [
+                {
+                  "word": "fox"
+                },
+                {
+                  "word": "flag"
+                }
+              ]
+            },
+            {
+              "word": "flags",
+              "pic": "flag",
+              "segments": [
+                "f",
+                "l",
+                "a",
+                "g",
+                "s"
+              ],
+              "distractors": [
+                {
+                  "word": "frog"
+                },
+                {
+                  "word": "fan"
+                }
+              ]
+            },
+            {
+              "word": "drums",
+              "pic": "drum",
+              "segments": [
+                "d",
+                "r",
+                "u",
+                "m",
+                "s"
+              ],
+              "distractors": [
+                {
+                  "word": "duck"
+                },
+                {
+                  "word": "dress"
+                }
+              ]
+            },
+            {
+              "word": "hands",
+              "pic": "hand",
+              "segments": [
+                "h",
+                "a",
+                "n",
+                "d",
+                "s"
+              ],
+              "distractors": [
+                {
+                  "word": "hat"
+                },
+                {
+                  "word": "hen"
+                }
+              ]
+            },
+            {
+              "word": "crabs",
+              "pic": "crab",
+              "segments": [
+                "c",
+                "r",
+                "a",
+                "b",
+                "s"
+              ],
+              "distractors": [
+                {
+                  "word": "cab"
+                },
+                {
+                  "word": "cat"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "2": {
+        "name": "Tue",
+        "sound": null,
+        "review": [
+          "v",
+          "w",
+          "x",
+          "y"
+        ],
+        "title": "Review: v w x y",
+        "minutes": 10,
+        "blend": [
+          "van",
+          "web",
+          "fox",
+          "yes",
+          "wig"
+        ],
+        "steps": [
+          {
+            "label": "Review sounds",
+            "min": 2,
+            "do": "Show v, w, x and y one at a time. Your child says each sound, quick and pure. A wobbly one: say it together, then come back to it at the end.",
+            "say": "What sound is this?"
+          },
+          {
+            "label": "Blend",
+            "min": 3,
+            "do": "Robot talk first, with no letters, then Blend it: five words with dots and lines, then the same words without.",
+            "say": "f, o, x. What word?"
+          },
+          {
+            "label": "Spell and write",
+            "min": 2,
+            "do": "Say box. Your child says the sounds, then writes it on paper. Check it together, sound by sound.",
+            "say": "Box. What sounds can you hear?"
+          }
+        ],
+        "game": {
+          "type": "blendpick",
+          "say": "Tap each tile and say its sound. Say the word. Then tap the picture.",
+          "words": [
+            {
+              "word": "van",
+              "segments": [
+                "v",
+                "a",
+                "n"
+              ],
+              "distractors": [
+                {
+                  "word": "vet"
+                },
+                {
+                  "word": "bus"
+                }
+              ]
+            },
+            {
+              "word": "web",
+              "segments": [
+                "w",
+                "e",
+                "b"
+              ],
+              "distractors": [
+                {
+                  "word": "wing"
+                },
+                {
+                  "word": "net"
+                }
+              ]
+            },
+            {
+              "word": "fox",
+              "segments": [
+                "f",
+                "o",
+                "x"
+              ],
+              "distractors": [
+                {
+                  "word": "dog"
+                },
+                {
+                  "word": "box"
+                }
+              ]
+            },
+            {
+              "word": "six",
+              "segments": [
+                "s",
+                "i",
+                "x"
+              ],
+              "distractors": [
+                {
+                  "word": "sock"
+                },
+                {
+                  "word": "sun"
+                }
+              ]
+            },
+            {
+              "word": "box",
+              "segments": [
+                "b",
+                "o",
+                "x"
+              ],
+              "distractors": [
+                {
+                  "word": "fox"
+                },
+                {
+                  "word": "bag"
+                }
+              ]
+            }
+          ]
+        },
+        "stretch": {
+          "type": "alien",
+          "label": "Stretch: real or alien?",
+          "say": "Read the word. Is it a real word or an alien word?",
+          "items": [
+            {
+              "word": "vet",
+              "real": true
+            },
+            {
+              "word": "wub",
+              "real": false
+            },
+            {
+              "word": "yell",
+              "real": true
+            },
+            {
+              "word": "yex",
+              "real": false
+            },
+            {
+              "word": "wax",
+              "real": true
+            },
+            {
+              "word": "vack",
+              "real": false
+            }
+          ]
+        },
+        "challenge": {
+          "type": "yesno",
+          "label": "Challenge: yes or no, with tricky words",
+          "say": "Read the question. Is it yes or no?",
+          "paper": "write can we sing? on paper. Your child reads it and tells you yes or no. Then make up a silly one together with he or she in it.",
+          "items": [
+            {
+              "text": "can we hop?",
+              "yes": true
+            },
+            {
+              "text": "can a fish hug me?",
+              "yes": false
+            },
+            {
+              "text": "can she sing a song?",
+              "yes": true
+            },
+            {
+              "text": "has he got six legs?",
+              "yes": false
+            },
+            {
+              "text": "can we go to the shops?",
+              "yes": true
+            },
+            {
+              "text": "can a fox push a bus?",
+              "yes": false
+            }
+          ]
+        }
+      },
+      "3": {
+        "name": "Wed",
+        "sound": null,
+        "review": [
+          "z",
+          "zz",
+          "qu",
+          "ch"
+        ],
+        "title": "Review: z zz qu ch",
+        "minutes": 10,
+        "blend": [
+          "zip",
+          "buzz",
+          "quick",
+          "chip",
+          "chop"
+        ],
+        "steps": [
+          {
+            "label": "Review sounds",
+            "min": 2,
+            "do": "Show z, zz, qu and ch one at a time. Your child says each sound, quick and pure. A wobbly one: say it together, then come back to it at the end. In zz, qu and ch, two letters make one sound.",
+            "say": "What sound is this?"
+          },
+          {
+            "label": "Blend",
+            "min": 3,
+            "do": "Robot talk first, with no letters, then Blend it: five words with dots and lines, then the same words without.",
+            "say": "ch, i, p. What word?"
+          },
+          {
+            "label": "Spell and write",
+            "min": 2,
+            "do": "Say chop. Your child says the sounds, then writes it on paper. Check it together, sound by sound.",
+            "say": "Chop. What sounds can you hear?"
+          }
+        ],
+        "game": {
+          "type": "hunt",
+          "say": "Tap the things that start with ch.",
+          "items": [
+            {
+              "word": "chick",
+              "match": true
+            },
+            {
+              "word": "chair",
+              "match": true
+            },
+            {
+              "word": "cheese",
+              "match": true
+            },
+            {
+              "word": "zebra",
+              "match": false
+            },
+            {
+              "word": "queen",
+              "match": false
+            },
+            {
+              "word": "shell",
+              "match": false
+            }
+          ]
+        },
+        "stretch": {
+          "type": "yesno",
+          "label": "Stretch: yes or no?",
+          "say": "Read the question. Is it yes or no?",
+          "items": [
+            {
+              "text": "can a duck quack?",
+              "yes": true
+            },
+            {
+              "text": "can a zip sing?",
+              "yes": false
+            },
+            {
+              "text": "can a chick peck?",
+              "yes": true
+            },
+            {
+              "text": "can a chip run?",
+              "yes": false
+            },
+            {
+              "text": "can a man chop a log?",
+              "yes": true
+            },
+            {
+              "text": "has a fish got a chin?",
+              "yes": false
+            }
+          ]
+        },
+        "challenge": {
+          "type": "yesno",
+          "label": "Challenge: yes or no, longer questions",
+          "say": "Read the whole question. Is it yes or no?",
+          "paper": "two in a row: write can a pig sing? and can a dog run? on paper, one under the other. Your child reads both and answers each one.",
+          "items": [
+            {
+              "text": "can a man chop up a big log?",
+              "yes": true
+            },
+            {
+              "text": "can a dog chat to a fish?",
+              "yes": false
+            },
+            {
+              "text": "can a duck quack and a dog yap?",
+              "yes": true
+            },
+            {
+              "text": "is a bus as quick as a jet?",
+              "yes": false
+            },
+            {
+              "text": "can we get chips at a shop?",
+              "yes": true
+            },
+            {
+              "text": "is a chick as big as a van?",
+              "yes": false
+            }
+          ]
+        }
+      },
+      "4": {
+        "name": "Thu",
+        "sound": null,
+        "review": [
+          "sh",
+          "th",
+          "ng",
+          "nk"
+        ],
+        "title": "Review: sh th ng nk",
+        "minutes": 10,
+        "blend": [
+          "ship",
+          "bath",
+          "king",
+          "pink",
+          "wings"
+        ],
+        "steps": [
+          {
+            "label": "Review sounds",
+            "min": 2,
+            "do": "Show sh, th, ng and nk one at a time. Your child says each sound, quick and pure. A wobbly one: say it together, then come back to it at the end. Two letters, one sound, every time.",
+            "say": "What sound is this?"
+          },
+          {
+            "label": "Blend",
+            "min": 3,
+            "do": "Robot talk first, with no letters, then Blend it: five words with dots and lines, then the same words without.",
+            "say": "k, i, ng. What word?"
+          },
+          {
+            "label": "Spell and write",
+            "min": 2,
+            "do": "Say ship. Your child says the sounds, then writes it on paper. Then ships: the s goes on the end.",
+            "say": "Ship. What sounds can you hear?"
+          }
+        ],
+        "game": {
+          "type": "blendpick",
+          "say": "Tap each tile and say its sound. Say the word. Then tap the picture.",
+          "words": [
+            {
+              "word": "shell",
+              "segments": [
+                "sh",
+                "e",
+                "ll"
+              ],
+              "distractors": [
+                {
+                  "word": "bell"
+                },
+                {
+                  "word": "ship"
+                }
+              ]
+            },
+            {
+              "word": "bath",
+              "segments": [
+                "b",
+                "a",
+                "th"
+              ],
+              "distractors": [
+                {
+                  "word": "bed"
+                },
+                {
+                  "word": "bus"
+                }
+              ]
+            },
+            {
+              "word": "king",
+              "segments": [
+                "k",
+                "i",
+                "ng"
+              ],
+              "distractors": [
+                {
+                  "word": "queen"
+                },
+                {
+                  "word": "kid"
+                }
+              ]
+            },
+            {
+              "word": "wink",
+              "segments": [
+                "w",
+                "i",
+                "nk"
+              ],
+              "distractors": [
+                {
+                  "word": "wing"
+                },
+                {
+                  "word": "web"
+                }
+              ]
+            },
+            {
+              "word": "fish",
+              "segments": [
+                "f",
+                "i",
+                "sh"
+              ],
+              "distractors": [
+                {
+                  "word": "dish"
+                },
+                {
+                  "word": "fin"
+                }
+              ]
+            }
+          ]
+        },
+        "stretch": {
+          "type": "segment",
+          "label": "Stretch: spell it with sounds",
+          "say": "Listen to the word. Tap its sounds in order.",
+          "words": [
+            {
+              "word": "ship",
+              "segments": [
+                "sh",
+                "i",
+                "p"
+              ]
+            },
+            {
+              "word": "bath",
+              "segments": [
+                "b",
+                "a",
+                "th"
+              ]
+            },
+            {
+              "word": "song",
+              "segments": [
+                "s",
+                "o",
+                "ng"
+              ]
+            },
+            {
+              "word": "pink",
+              "segments": [
+                "p",
+                "i",
+                "nk"
+              ]
+            }
+          ]
+        },
+        "challenge": {
+          "type": "segment",
+          "label": "Challenge: spell five-sound words",
+          "say": "Listen to the word. Tap every sound in order. There are five.",
+          "paper": "write frogs and drinks; check each sound together.",
+          "words": [
+            {
+              "word": "drinks",
+              "segments": [
+                "d",
+                "r",
+                "i",
+                "nk",
+                "s"
+              ],
+              "pic": "drink"
+            },
+            {
+              "word": "hands",
+              "segments": [
+                "h",
+                "a",
+                "n",
+                "d",
+                "s"
+              ],
+              "pic": "hand"
+            },
+            {
+              "word": "frogs",
+              "segments": [
+                "f",
+                "r",
+                "o",
+                "g",
+                "s"
+              ],
+              "pic": "frog"
+            },
+            {
+              "word": "crabs",
+              "segments": [
+                "c",
+                "r",
+                "a",
+                "b",
+                "s"
+              ],
+              "pic": "crab"
+            },
+            {
+              "word": "flags",
+              "segments": [
+                "f",
+                "l",
+                "a",
+                "g",
+                "s"
+              ],
+              "pic": "flag"
+            }
+          ]
+        }
+      },
+      "5": {
+        "name": "Fri",
+        "sound": null,
+        "title": "Tricky words and every sound",
+        "minutes": 10,
+        "blend": [
+          "zips",
+          "ships",
+          "chips",
+          "rings",
+          "ducks"
+        ],
+        "steps": [
+          {
+            "label": "Every sound",
+            "min": 2,
+            "do": "All this half term's sounds on the review cards. Then the tricky words we, me and be, which school taught last week: show the word, say it, spot the tricky part, say it again. Then she, he and the.",
+            "say": "In we, me, be, he and she, the e says ee."
+          },
+          {
+            "label": "Blend",
+            "min": 3,
+            "do": "Robot talk first, with no letters, then Blend it: five words from school's practice sheet, each with an s on the end, with dots and lines, then the same words without.",
+            "say": "ch, i, p, s. What word?"
+          },
+          {
+            "label": "Spell and write",
+            "min": 2,
+            "do": "Say chips and rings. Your child writes them on paper. Check together, sound by sound."
+          }
+        ],
+        "game": {
+          "type": "tricky",
+          "say": "Say the word. Then tap the tricky part.",
+          "words": [
+            "we",
+            "me",
+            "be",
+            "she",
+            "he",
+            "the",
+            "of",
+            "push"
+          ]
+        },
+        "stretch": {
+          "type": "mark",
+          "label": "Stretch: read eight words, you mark",
+          "say": "Your child reads each word aloud. You tap the tick or the cross.",
+          "words": [
+            "zips",
+            "ships",
+            "chips",
+            "rings",
+            "pins",
+            "dogs",
+            "sings",
+            "ducks"
+          ]
+        },
+        "challenge": {
+          "type": "alien",
+          "label": "Challenge: real or alien, four sounds",
+          "say": "Sound out every letter, then push them together. Is it a real word or an alien word?",
+          "paper": "you say We go to the shops. Your child writes the sentence, with a capital letter at the start and a full stop at the end.",
+          "items": [
+            {
+              "word": "chimp",
+              "real": true
+            },
+            {
+              "word": "shimp",
+              "real": false
+            },
+            {
+              "word": "swing",
+              "real": true
+            },
+            {
+              "word": "swong",
+              "real": false
+            },
+            {
+              "word": "lunch",
+              "real": true
+            },
+            {
+              "word": "lanch",
+              "real": false
+            },
+            {
+              "word": "bench",
+              "real": true
+            },
+            {
+              "word": "zench",
+              "real": false
+            }
+          ]
+        }
+      }
+    },
+    "weekend": "No set session. A book together, and if one of this half term's sounds turns up on a sign or a packet (sh on a shop, ch on chips), spot it and leave it there.",
+    "memory": [
+      {
+        "grapheme": "sh",
+        "word": "shell"
+      },
+      {
+        "grapheme": "th",
+        "word": "three"
+      },
+      {
+        "grapheme": "ch",
+        "word": "chair"
+      },
+      {
+        "grapheme": "qu",
+        "word": "quack"
+      },
+      {
+        "grapheme": "w",
+        "word": "web"
+      },
+      {
+        "grapheme": "j",
+        "word": "jet"
+      }
+    ],
+    "rhymes": [
+      {
+        "target": {
+          "word": "bell"
+        },
+        "options": [
+          {
+            "word": "shell",
+            "right": true
+          },
+          {
+            "word": "bed",
+            "right": false
+          },
+          {
+            "word": "bat",
+            "right": false
+          }
+        ]
+      },
+      {
+        "target": {
+          "word": "king"
+        },
+        "options": [
+          {
+            "word": "ring",
+            "right": true
+          },
+          {
+            "word": "kid",
+            "right": false
+          },
+          {
+            "word": "sock",
+            "right": false
+          }
+        ]
+      },
+      {
+        "target": {
+          "word": "fox"
+        },
+        "options": [
+          {
+            "word": "box",
+            "right": true
+          },
+          {
+            "word": "fan",
+            "right": false
+          },
+          {
+            "word": "dog",
+            "right": false
+          }
+        ]
+      }
+    ],
+    "stretchNote": "Only if the main game was easy. Stop at the first wobble; a stretch that becomes a struggle teaches the wrong lesson. We never go on to next week's sounds early: school's order matters.",
+    "sEndings": true
+  },
+  "maths": {
+    "topic": "Making the numbers to 5 from two parts",
+    "vocab": [
+      "part",
+      "altogether",
+      "makes",
+      "and",
+      "how many are hiding",
+      "another way"
+    ],
+    "stems": [
+      "\"Three and two makes five.\"",
+      "\"Five altogether. Three here. How many are hiding?\"",
+      "\"Is there another way to make five?\""
+    ],
+    "source": "From the 4 December school update: the composition of the numbers 1 to 5 (how each number is made from smaller parts), through practical activities. Home practice runs a week behind school for maths.",
+    "everyday": [
+      "<b>Two hands:</b> five raisins. Hide some in one hand and show the rest. How many are hiding?",
+      "<b>Two colours:</b> a five frame (five boxes in a row) with buttons and coins: three buttons and two coins makes five.",
+      "<b>Fingers:</b> show me four. Now show me four a different way (two and two, three and one).",
+      "<b>Snacks:</b> five crackers on two plates. How many ways can you share them out?"
+    ],
+    "days": {
+      "1": {
+        "title": "Making 4",
+        "short": "4",
+        "minutes": 5,
+        "steps": [
+          {
+            "do": "Put four small things in a row (buttons, coins, pasta). Slide one away from the rest.",
+            "say": "Three and one. How many altogether?"
+          },
+          {
+            "do": "Push them back together, then split them a different way.",
+            "say": "Two and two makes four. Is there another way?"
+          },
+          {
+            "do": "Your child splits the four and tells you the two parts."
+          }
+        ],
+        "check": {
+          "say": "How many altogether?",
+          "questions": [
+            {
+              "kind": "which",
+              "say": "Three apples and one more. How many altogether?",
+              "options": [
+                [
+                  "3"
+                ],
+                [
+                  "4"
+                ],
+                [
+                  "5"
+                ]
+              ],
+              "correct": 1,
+              "pattern": [
+                "apple",
+                "apple",
+                "apple",
+                "+",
+                "apple"
+              ]
+            },
+            {
+              "kind": "which",
+              "say": "Two stars and two more. How many altogether?",
+              "options": [
+                [
+                  "4"
+                ],
+                [
+                  "3"
+                ],
+                [
+                  "5"
+                ]
+              ],
+              "correct": 0,
+              "pattern": [
+                "star",
+                "star",
+                "+",
+                "star",
+                "star"
+              ]
+            },
+            {
+              "kind": "which",
+              "say": "One duck and three more. How many altogether?",
+              "options": [
+                [
+                  "5"
+                ],
+                [
+                  "3"
+                ],
+                [
+                  "4"
+                ]
+              ],
+              "correct": 2,
+              "pattern": [
+                "duck",
+                "+",
+                "duck",
+                "duck",
+                "duck"
+              ]
+            }
+          ]
+        },
+        "stretch": {
+          "label": "Stretch: making 4, as numbers",
+          "say": "Listen carefully.",
+          "questions": [
+            {
+              "kind": "which",
+              "say": "Which makes four?",
+              "options": [
+                [
+                  "2",
+                  "+",
+                  "2"
+                ],
+                [
+                  "2",
+                  "+",
+                  "1"
+                ],
+                [
+                  "3",
+                  "+",
+                  "2"
+                ]
+              ],
+              "correct": 0,
+              "hint": "Count them all together."
+            },
+            {
+              "kind": "which",
+              "say": "Four altogether. Three here. How many are hiding?",
+              "options": [
+                [
+                  "2"
+                ],
+                [
+                  "1"
+                ],
+                [
+                  "3"
+                ]
+              ],
+              "correct": 1,
+              "pattern": [
+                "dog",
+                "dog",
+                "dog",
+                "+",
+                "?"
+              ]
+            }
+          ]
+        },
+        "challenge": {
+          "label": "Challenge: count on",
+          "say": "Start at the bigger number and count on.",
+          "paper": "roll two dice, or pick two number cards up to 5. Start at the bigger number and count on the other one. No need to count the first number again.",
+          "questions": [
+            {
+              "kind": "which",
+              "say": "Five and two more. Start at five and count on two.",
+              "options": [
+                [
+                  "6"
+                ],
+                [
+                  "7"
+                ],
+                [
+                  "8"
+                ]
+              ],
+              "correct": 1,
+              "pattern": [
+                "5",
+                "+",
+                "2",
+                "=",
+                "?"
+              ],
+              "hint": "Put five in your head. Count on two fingers."
+            },
+            {
+              "kind": "which",
+              "say": "Four and three more. Start at four and count on three.",
+              "options": [
+                [
+                  "7"
+                ],
+                [
+                  "6"
+                ],
+                [
+                  "8"
+                ]
+              ],
+              "correct": 0,
+              "pattern": [
+                "4",
+                "+",
+                "3",
+                "=",
+                "?"
+              ],
+              "hint": "Put four in your head. Count on three fingers."
+            },
+            {
+              "kind": "which",
+              "say": "Three and three more. How many altogether?",
+              "options": [
+                [
+                  "5"
+                ],
+                [
+                  "6"
+                ],
+                [
+                  "7"
+                ]
+              ],
+              "correct": 1,
+              "pattern": [
+                "3",
+                "+",
+                "3",
+                "=",
+                "?"
+              ],
+              "hint": "A double. Three fingers on each hand."
+            }
+          ]
+        }
+      },
+      "2": {
+        "title": "Making 5",
+        "short": "5",
+        "minutes": 5,
+        "steps": [
+          {
+            "do": "Put five small things on a five frame (five boxes in a row), or in a row on the table. Slide one away.",
+            "say": "Four and one makes five."
+          },
+          {
+            "do": "Push them back, then slide two away.",
+            "say": "Three and two makes five. Is there another way?"
+          },
+          {
+            "do": "Draw each way your child finds: dots in two groups."
+          }
+        ],
+        "check": {
+          "say": "How many altogether?",
+          "questions": [
+            {
+              "kind": "which",
+              "say": "Four frogs and one more. How many altogether?",
+              "options": [
+                [
+                  "5"
+                ],
+                [
+                  "4"
+                ],
+                [
+                  "6"
+                ]
+              ],
+              "correct": 0,
+              "pattern": [
+                "frog",
+                "frog",
+                "frog",
+                "frog",
+                "+",
+                "frog"
+              ]
+            },
+            {
+              "kind": "which",
+              "say": "Three cats and two more. How many altogether?",
+              "options": [
+                [
+                  "4"
+                ],
+                [
+                  "6"
+                ],
+                [
+                  "5"
+                ]
+              ],
+              "correct": 2,
+              "pattern": [
+                "cat",
+                "cat",
+                "cat",
+                "+",
+                "cat",
+                "cat"
+              ]
+            },
+            {
+              "kind": "which",
+              "say": "Two eggs and three more. How many altogether?",
+              "options": [
+                [
+                  "5"
+                ],
+                [
+                  "4"
+                ],
+                [
+                  "3"
+                ]
+              ],
+              "correct": 0,
+              "pattern": [
+                "egg",
+                "egg",
+                "+",
+                "egg",
+                "egg",
+                "egg"
+              ]
+            }
+          ]
+        },
+        "stretch": {
+          "label": "Stretch: making 5, as numbers",
+          "say": "Listen carefully.",
+          "questions": [
+            {
+              "kind": "which",
+              "say": "Which makes five?",
+              "options": [
+                [
+                  "3",
+                  "+",
+                  "1"
+                ],
+                [
+                  "3",
+                  "+",
+                  "2"
+                ],
+                [
+                  "2",
+                  "+",
+                  "2"
+                ]
+              ],
+              "correct": 1,
+              "hint": "Count them all together."
+            },
+            {
+              "kind": "which",
+              "say": "Five altogether. Four here. How many are hiding?",
+              "options": [
+                [
+                  "1"
+                ],
+                [
+                  "2"
+                ],
+                [
+                  "0"
+                ]
+              ],
+              "correct": 0,
+              "pattern": [
+                "sun",
+                "sun",
+                "sun",
+                "sun",
+                "+",
+                "?"
+              ]
+            }
+          ]
+        },
+        "challenge": {
+          "label": "Challenge: count on",
+          "say": "Start at the bigger number and count on.",
+          "paper": "five pieces of pasta in a bowl. Drop in three more, one at a time, counting on from five.",
+          "questions": [
+            {
+              "kind": "which",
+              "say": "Six and two more. Start at six and count on two.",
+              "options": [
+                [
+                  "7"
+                ],
+                [
+                  "8"
+                ],
+                [
+                  "9"
+                ]
+              ],
+              "correct": 1,
+              "pattern": [
+                "6",
+                "+",
+                "2",
+                "=",
+                "?"
+              ],
+              "hint": "Put six in your head. Count on two fingers."
+            },
+            {
+              "kind": "which",
+              "say": "Five and four more. Start at five and count on four.",
+              "options": [
+                [
+                  "9"
+                ],
+                [
+                  "8"
+                ],
+                [
+                  "10"
+                ]
+              ],
+              "correct": 0,
+              "pattern": [
+                "5",
+                "+",
+                "4",
+                "=",
+                "?"
+              ],
+              "hint": "Put five in your head. Count on four fingers."
+            },
+            {
+              "kind": "which",
+              "say": "Four and four more. How many altogether?",
+              "options": [
+                [
+                  "6"
+                ],
+                [
+                  "10"
+                ],
+                [
+                  "8"
+                ]
+              ],
+              "correct": 2,
+              "pattern": [
+                "4",
+                "+",
+                "4",
+                "=",
+                "?"
+              ],
+              "hint": "A double. Four fingers on each hand."
+            }
+          ]
+        }
+      },
+      "3": {
+        "title": "How many are hiding?",
+        "short": "hide",
+        "minutes": 5,
+        "steps": [
+          {
+            "do": "Count five small things together. Hide some in one hand and show the rest.",
+            "say": "Five altogether. I can see three. How many are hiding?"
+          },
+          {
+            "do": "Open your hand to check. Do it again with a different number hidden."
+          },
+          {
+            "do": "Swap: your child hides some and you work it out, thinking aloud."
+          }
+        ],
+        "check": {
+          "say": "How many are hiding?",
+          "questions": [
+            {
+              "kind": "which",
+              "say": "Five altogether. Three here. How many are hiding?",
+              "options": [
+                [
+                  "1"
+                ],
+                [
+                  "2"
+                ],
+                [
+                  "3"
+                ]
+              ],
+              "correct": 1,
+              "pattern": [
+                "apple",
+                "apple",
+                "apple",
+                "+",
+                "?"
+              ]
+            },
+            {
+              "kind": "which",
+              "say": "Four altogether. Two here. How many are hiding?",
+              "options": [
+                [
+                  "2"
+                ],
+                [
+                  "1"
+                ],
+                [
+                  "3"
+                ]
+              ],
+              "correct": 0,
+              "pattern": [
+                "star",
+                "star",
+                "+",
+                "?"
+              ]
+            },
+            {
+              "kind": "which",
+              "say": "Three altogether. One here. How many are hiding?",
+              "options": [
+                [
+                  "1"
+                ],
+                [
+                  "3"
+                ],
+                [
+                  "2"
+                ]
+              ],
+              "correct": 2,
+              "pattern": [
+                "duck",
+                "+",
+                "?"
+              ]
+            }
+          ]
+        },
+        "stretch": {
+          "label": "Stretch: the missing number",
+          "say": "How many in the other hand?",
+          "questions": [
+            {
+              "kind": "which",
+              "say": "Five altogether. Two in one hand. How many in the other?",
+              "options": [
+                [
+                  "2"
+                ],
+                [
+                  "3"
+                ],
+                [
+                  "4"
+                ]
+              ],
+              "correct": 1,
+              "pattern": [
+                "2",
+                "+",
+                "?",
+                "=",
+                "5"
+              ],
+              "hint": "Two, then count on to five."
+            },
+            {
+              "kind": "which",
+              "say": "Four altogether. One in one hand. How many in the other?",
+              "options": [
+                [
+                  "3"
+                ],
+                [
+                  "2"
+                ],
+                [
+                  "4"
+                ]
+              ],
+              "correct": 0,
+              "pattern": [
+                "1",
+                "+",
+                "?",
+                "=",
+                "4"
+              ],
+              "hint": "One, then count on to four."
+            }
+          ]
+        },
+        "challenge": {
+          "label": "Challenge: count on",
+          "say": "Start at the bigger number and count on.",
+          "paper": "stand on the bottom stair and call it seven. Climb two more, counting on.",
+          "questions": [
+            {
+              "kind": "which",
+              "say": "Seven and two more. Start at seven and count on two.",
+              "options": [
+                [
+                  "8"
+                ],
+                [
+                  "10"
+                ],
+                [
+                  "9"
+                ]
+              ],
+              "correct": 2,
+              "pattern": [
+                "7",
+                "+",
+                "2",
+                "=",
+                "?"
+              ],
+              "hint": "Put seven in your head. Count on two fingers."
+            },
+            {
+              "kind": "which",
+              "say": "Three and five more. Start at five and count on three.",
+              "options": [
+                [
+                  "8"
+                ],
+                [
+                  "7"
+                ],
+                [
+                  "9"
+                ]
+              ],
+              "correct": 0,
+              "pattern": [
+                "3",
+                "+",
+                "5",
+                "=",
+                "?"
+              ],
+              "hint": "Put five in your head. Count on three fingers."
+            },
+            {
+              "kind": "which",
+              "say": "Five and five more. How many altogether?",
+              "options": [
+                [
+                  "10"
+                ],
+                [
+                  "9"
+                ],
+                [
+                  "11"
+                ]
+              ],
+              "correct": 0,
+              "pattern": [
+                "5",
+                "+",
+                "5",
+                "=",
+                "?"
+              ],
+              "hint": "A double. All your fingers."
+            }
+          ]
+        }
+      },
+      "4": {
+        "title": "The same number, a different way",
+        "short": "ways",
+        "minutes": 5,
+        "steps": [
+          {
+            "do": "Show five on your fingers: three on one hand, two on the other.",
+            "say": "Three and two makes five. Can you show me five a different way?"
+          },
+          {
+            "do": "Try four and one, then five and none. Then find the ways to show four."
+          },
+          {
+            "do": "Your child shows a number two ways and you say the parts."
+          }
+        ],
+        "check": {
+          "say": "Which one makes the number?",
+          "questions": [
+            {
+              "kind": "which",
+              "say": "Which makes four?",
+              "options": [
+                [
+                  "3",
+                  "+",
+                  "1"
+                ],
+                [
+                  "2",
+                  "+",
+                  "1"
+                ],
+                [
+                  "4",
+                  "+",
+                  "1"
+                ]
+              ],
+              "correct": 0
+            },
+            {
+              "kind": "which",
+              "say": "Which makes five?",
+              "options": [
+                [
+                  "2",
+                  "+",
+                  "2"
+                ],
+                [
+                  "4",
+                  "+",
+                  "1"
+                ],
+                [
+                  "3",
+                  "+",
+                  "1"
+                ]
+              ],
+              "correct": 1
+            },
+            {
+              "kind": "which",
+              "say": "Which makes three?",
+              "options": [
+                [
+                  "2",
+                  "+",
+                  "2"
+                ],
+                [
+                  "1",
+                  "+",
+                  "1"
+                ],
+                [
+                  "2",
+                  "+",
+                  "1"
+                ]
+              ],
+              "correct": 2
+            }
+          ]
+        },
+        "stretch": {
+          "label": "Stretch: with none",
+          "say": "Listen carefully.",
+          "questions": [
+            {
+              "kind": "which",
+              "say": "Five and none more. How many altogether?",
+              "options": [
+                [
+                  "0"
+                ],
+                [
+                  "5"
+                ],
+                [
+                  "6"
+                ]
+              ],
+              "correct": 1,
+              "pattern": [
+                "5",
+                "+",
+                "0",
+                "=",
+                "?"
+              ],
+              "hint": "None more means nothing is added."
+            },
+            {
+              "kind": "which",
+              "say": "Which makes five?",
+              "options": [
+                [
+                  "5",
+                  "+",
+                  "0"
+                ],
+                [
+                  "4",
+                  "+",
+                  "0"
+                ],
+                [
+                  "3",
+                  "+",
+                  "1"
+                ]
+              ],
+              "correct": 0,
+              "hint": "Count them all together."
+            }
+          ]
+        },
+        "challenge": {
+          "label": "Challenge: count on",
+          "say": "Start at the bigger number and count on.",
+          "paper": "say two numbers up to 5. Your child says which is bigger, starts there and counts on the other.",
+          "questions": [
+            {
+              "kind": "which",
+              "say": "Six and three more. Start at six and count on three.",
+              "options": [
+                [
+                  "9"
+                ],
+                [
+                  "8"
+                ],
+                [
+                  "10"
+                ]
+              ],
+              "correct": 0,
+              "pattern": [
+                "6",
+                "+",
+                "3",
+                "=",
+                "?"
+              ],
+              "hint": "Put six in your head. Count on three fingers."
+            },
+            {
+              "kind": "which",
+              "say": "Two and six more. Start at six and count on two.",
+              "options": [
+                [
+                  "7"
+                ],
+                [
+                  "9"
+                ],
+                [
+                  "8"
+                ]
+              ],
+              "correct": 2,
+              "pattern": [
+                "2",
+                "+",
+                "6",
+                "=",
+                "?"
+              ],
+              "hint": "Put six in your head. Count on two fingers."
+            },
+            {
+              "kind": "which",
+              "say": "Which makes eight?",
+              "options": [
+                [
+                  "5",
+                  "+",
+                  "2"
+                ],
+                [
+                  "5",
+                  "+",
+                  "3"
+                ],
+                [
+                  "4",
+                  "+",
+                  "3"
+                ]
+              ],
+              "correct": 1,
+              "hint": "Start at the first number and count on."
+            }
+          ]
+        }
+      },
+      "5": {
+        "title": "Making numbers to 5, mixed",
+        "short": "mix",
+        "minutes": 5,
+        "steps": [
+          {
+            "do": "No objects this time.",
+            "say": "I am thinking of two numbers that make five. One of them is three. What is the other?"
+          },
+          {
+            "do": "Check it with fingers or counters. Do it again for four."
+          },
+          {
+            "do": "Your child thinks of two parts and gives you the clue."
+          }
+        ],
+        "check": {
+          "say": "Listen carefully.",
+          "questions": [
+            {
+              "kind": "which",
+              "say": "Three pigs and two more. How many altogether?",
+              "options": [
+                [
+                  "5"
+                ],
+                [
+                  "4"
+                ],
+                [
+                  "6"
+                ]
+              ],
+              "correct": 0,
+              "pattern": [
+                "pig",
+                "pig",
+                "pig",
+                "+",
+                "pig",
+                "pig"
+              ]
+            },
+            {
+              "kind": "which",
+              "say": "Five altogether. Four here. How many are hiding?",
+              "options": [
+                [
+                  "2"
+                ],
+                [
+                  "0"
+                ],
+                [
+                  "1"
+                ]
+              ],
+              "correct": 2,
+              "pattern": [
+                "dog",
+                "dog",
+                "dog",
+                "dog",
+                "+",
+                "?"
+              ]
+            },
+            {
+              "kind": "which",
+              "say": "Which makes four?",
+              "options": [
+                [
+                  "2",
+                  "+",
+                  "2"
+                ],
+                [
+                  "3",
+                  "+",
+                  "2"
+                ],
+                [
+                  "1",
+                  "+",
+                  "2"
+                ]
+              ],
+              "correct": 0
+            }
+          ]
+        },
+        "stretch": {
+          "label": "Stretch: all the ways to make 5",
+          "say": "Listen carefully.",
+          "questions": [
+            {
+              "kind": "which",
+              "say": "Which makes five?",
+              "options": [
+                [
+                  "1",
+                  "+",
+                  "3"
+                ],
+                [
+                  "1",
+                  "+",
+                  "4"
+                ],
+                [
+                  "2",
+                  "+",
+                  "2"
+                ]
+              ],
+              "correct": 1,
+              "hint": "Count them all together."
+            },
+            {
+              "kind": "which",
+              "say": "Five altogether. None in one hand. How many in the other?",
+              "options": [
+                [
+                  "0"
+                ],
+                [
+                  "4"
+                ],
+                [
+                  "5"
+                ]
+              ],
+              "correct": 2,
+              "pattern": [
+                "0",
+                "+",
+                "?",
+                "=",
+                "5"
+              ],
+              "hint": "If one hand is empty, they are all in the other."
+            }
+          ]
+        },
+        "challenge": {
+          "label": "Challenge: count on, mixed",
+          "say": "Start at the bigger number and count on.",
+          "paper": "your child rolls two dice and says the sum by counting on from the bigger one. Three goes each.",
+          "questions": [
+            {
+              "kind": "which",
+              "say": "Five and three more. Start at five and count on three.",
+              "options": [
+                [
+                  "7"
+                ],
+                [
+                  "8"
+                ],
+                [
+                  "9"
+                ]
+              ],
+              "correct": 1,
+              "pattern": [
+                "5",
+                "+",
+                "3",
+                "=",
+                "?"
+              ],
+              "hint": "Put five in your head. Count on three fingers."
+            },
+            {
+              "kind": "which",
+              "say": "Eight and two more. Start at eight and count on two.",
+              "options": [
+                [
+                  "10"
+                ],
+                [
+                  "9"
+                ],
+                [
+                  "11"
+                ]
+              ],
+              "correct": 0,
+              "pattern": [
+                "8",
+                "+",
+                "2",
+                "=",
+                "?"
+              ],
+              "hint": "Put eight in your head. Count on two fingers."
+            },
+            {
+              "kind": "which",
+              "say": "Two and two more. How many altogether?",
+              "options": [
+                [
+                  "3"
+                ],
+                [
+                  "5"
+                ],
+                [
+                  "4"
+                ]
+              ],
+              "correct": 2,
+              "pattern": [
+                "2",
+                "+",
+                "2",
+                "=",
+                "?"
+              ],
+              "hint": "A double. Two fingers on each hand."
+            }
+          ]
+        }
+      }
+    },
+    "weekend": "No maths session. If it comes up on its own, five grapes in two hands, say \"three and two makes five\" and leave it there."
+  },
+  "school": {
+    "lastWeek": [
+      "<b>Phonics:</b> no new sounds. A review of words with s on the end (hats, sits), words where the s says z (his, bags), and all the sounds learned this term. Tricky words we, me and be.",
+      "<b>English:</b> a new book, Alan's Big Scary Teeth (Jarvis). The children talked about the characters and what happens, found words to describe Alan, retold the story in sentences and acted it out.",
+      "<b>Maths:</b> how the numbers 1 to 5 are made from smaller parts, through practical activities.",
+      "<b>Understanding the World:</b> more maps: a 3D map built from small world toys, people, shapes and roads, and a model of a place the children know."
+    ],
+    "thisWeekPhonics": "a review of this half term's sounds, one group a day. School hasn't said what this week is: every sound in Little Wandle's list for this half term has been taught, and a review comes next in its order",
+    "asks": [
+      {
+        "text": "Play costumes: bring them in by Friday 11 December, in a clearly labelled bag. Every child has a slip saying what they need; ask a class teacher if you need another.",
+        "since": "4 December"
+      },
+      {
+        "text": "The play: keep practising your child's lines at home, and the songs from the script.",
+        "since": "4 December"
+      },
+      {
+        "text": "Keep reading books and the reading record in the book bag every day, above all on Fridays, when books are changed. Write a comment in the reading record each time you read at home.",
+        "since": "4 December"
+      },
+      {
+        "text": "Look at the phonics practice sheet attached to the update (words with s on the end; we, me, be, she, the).",
+        "since": "4 December"
+      }
+    ],
+    "standing": [
+      "<b>At home:</b> about 15 minutes of phonics and 10 of maths, including the stretch and challenge. School confirmed last week as the page ran it, so home and school are in step. This week has no new sounds: each day goes back over one group of this half term's sounds, and Friday uses the words from school's practice sheet."
+    ],
+    "term": {
+      "theme": "Superheroes, people who help us",
+      "question": "How have you changed since you were a baby?",
+      "stem": "I think… because…",
+      "word": "healthy",
+      "meaning": "food and habits that keep you strong and well.",
+      "home": "Draw a map of your local area together.",
+      "coming": "Play costumes are due in by Friday 11 December. Keep practising the lines and songs.",
+      "source": "Autumn 2 knowledge organiser"
+    }
+  },
+  "journey": [
+    {
+      "week": "Week 1",
+      "graphemes": "s a t p",
+      "state": "done"
+    },
+    {
+      "week": "Week 2",
+      "graphemes": "i n m d",
+      "state": "done"
+    },
+    {
+      "week": "Week 3",
+      "graphemes": "g o c k",
+      "state": "done",
+      "tricky": "is"
+    },
+    {
+      "week": "Week 4",
+      "graphemes": "ck e u r",
+      "state": "done",
+      "tricky": "I"
+    },
+    {
+      "week": "Week 5",
+      "graphemes": "h b f l",
+      "state": "done",
+      "tricky": "the"
+    },
+    {
+      "week": "Autumn 2 week 1",
+      "graphemes": "ff ll ss j",
+      "state": "done",
+      "tricky": "put, pull, full, as"
+    },
+    {
+      "week": "Autumn 2 week 2",
+      "graphemes": "v w x y",
+      "state": "done",
+      "tricky": "and, has, his, her"
+    },
+    {
+      "week": "Autumn 2 week 3",
+      "graphemes": "z zz qu ch, words ending in s",
+      "state": "done",
+      "tricky": "go, no, to, into"
+    },
+    {
+      "week": "Autumn 2 week 4",
+      "graphemes": "sh th ng nk",
+      "state": "done",
+      "tricky": "she, push, he, of"
+    },
+    {
+      "week": "Autumn 2 week 5",
+      "graphemes": "words ending in s, review",
+      "state": "done",
+      "tricky": "we, me, be"
+    },
+    {
+      "week": "Autumn 2 week 6",
+      "graphemes": "review of this half term's sounds",
+      "state": "now"
+    }
+  ],
+  "share": ""
+}

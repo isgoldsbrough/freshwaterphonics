@@ -46,7 +46,8 @@ for (const w of IDX.weeks) {
 }
 const cur = IDX.weeks.find(w => w.weekOf === IDX.current);
 // a review week with no new sounds should only happen when school says it is revising
-if (cur && cur.status === "review" && !(cur.focus || []).length)
+// a week file "note" says why (for example, every sound in the term's list has been taught), so no warning then
+if (cur && cur.status === "review" && !(cur.focus || []).length && !JSON.parse(readFileSync(join(SITE, "weeks", cur.file), "utf8")).note)
   warn(`current week ${cur.weekOf} is a review week with no new sounds. If school didn't say it's revising, use the next group from "Expected order" in school/reception/phonics-progress.md, marked expected`);
 if (cur && cur.file && readFileSync(join(SITE, "weeks/current.json"), "utf8") !== readFileSync(join(SITE, "weeks", cur.file), "utf8"))
   err(`weeks/current.json is not an exact copy of weeks/${cur.file}`);
@@ -199,6 +200,31 @@ const visible = el => el && !el.hidden && !el.closest("[hidden]");
     const wide = [...pd.querySelectorAll("body *")].filter(e => { const r = e.getBoundingClientRect(); return r.width && r.right > pe.clientWidth + 2 && getComputedStyle(e).position !== "fixed" && !e.closest("[style*=overflow], .ribbon"); }).slice(0, 5).map(e => e.tagName.toLowerCase() + (e.className ? "." + String(e.className).split(" ")[0] : "") + (e.id ? "#" + e.id : ""));
     Wn("phone width: page is " + pe.scrollWidth + "px wide on a " + pe.clientWidth + "px screen" + (wide.length ? " (" + wide.join(", ") + ")" : ""));
   }
+  // every book game, opened for real: title, sounds line, and every round draws something
+  const go = async src => { const l = loaded(F); F.src = src; await l; hook(F.contentWindow, src); await wait(600); return F.contentDocument; };
+  for (const file of [...new Set(IDX.weeks.filter(w => w.book).map(w => w.book.file))]) {
+    const b = await go(file), q = s => b.querySelector(s);
+    if (!q("#book-title") || !q("#book-title").textContent.trim()) { E(file + ": opens blank (no title)"); continue; }
+    if (!q("#taught").textContent.trim()) E(file + ": the 'Sounds used' line is empty");
+    const chips = [...b.querySelectorAll("#rounds button")];
+    if (chips.length < 3) E(file + ": only " + chips.length + " rounds on the page");
+    for (const chip of chips) { chip.click(); await wait(120); if (!q("#main") || !q("#main").textContent.trim()) E(file + ": round '" + chip.textContent.trim() + "' is empty"); }
+    R.log.push(file + ": " + chips.length + " rounds opened");
+  }
+  // every holiday in index.json, previewed with ?today=: the holiday tab shows and its games open
+  for (const br of IDX.breaks || []) {
+    const b = await go("index.html?today=" + br.from); await wait(1500);
+    const tabBtn = b.getElementById("tab-btn-half"), where = "holiday from " + br.from;
+    if (!visible(tabBtn)) { E(where + ": the holiday tab does not show"); continue; }
+    if (br.tab && tabBtn.textContent.trim() !== br.tab) E(where + ": tab says '" + tabBtn.textContent.trim() + "', expected '" + br.tab + "'");
+    tabBtn.click(); await wait(300);
+    if (!b.getElementById("half-script").textContent.includes(br.name || "Half term")) E(where + ": the holiday notes are missing");
+    if (!b.querySelectorAll("#half-grid .sound").length) E(where + ": no sounds to pick");
+    if (br.books && !b.querySelector("#half-side .launch.book")) E(where + ": book games are missing");
+    if (visible(b.getElementById("stale-banner"))) E(where + ": the 'out of date' banner shows during the holiday");
+    for (const pb of [...b.querySelectorAll("#half-side button.play")]) { pb.click(); await wait(400); if (!b.getElementById("stage").innerHTML.trim()) E(where + ": a holiday game opened empty"); b.getElementById("pm-close").click(); await wait(150); }
+    const bi = [...b.querySelectorAll("img")].filter(i => i.complete && i.naturalWidth === 0 && visible(i)); if (bi.length) E(where + ": broken pictures");
+  }
   R.done = true;
   document.getElementById("out").textContent = JSON.stringify(R);
 })().catch(e => { R.errors.push("harness: " + e.message); document.getElementById("out").textContent = JSON.stringify(R); });
@@ -216,15 +242,18 @@ await new Promise(r => server.listen(0, "127.0.0.1", r));
 const port = server.address().port;
 if (!existsSync(CHROME)) err("Google Chrome not found, so the page checks did not run");
 else {
-  const dom = await new Promise(res => {
+  const runChrome = () => new Promise(res => {
     import("node:child_process").then(({ execFile }) => execFile(CHROME, ["--headless=new", "--disable-gpu", "--mute-audio", "--autoplay-policy=no-user-gesture-required", "--virtual-time-budget=600000", "--dump-dom", `http://127.0.0.1:${port}/__check.html`], { maxBuffer: 1 << 26, timeout: 300000 }, (e, out) => res(out || "")));
   });
+  // Chrome now and then returns nothing; one more go before calling it a failure
+  let dom = await runChrome();
+  if (!/<pre id="out">\{/.test(dom)) { console.log("page: no result from Chrome, trying once more"); dom = await runChrome(); }
   const m = dom.match(/<pre id="out">([\s\S]*?)<\/pre>/);
   const raw = m ? m[1].replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, "&") : "";
   let R = null; try { R = JSON.parse(raw); } catch (e) {}
   if (!R || !R.done) err("page checks did not finish" + (R ? ": " + R.errors.join("; ") : " (no result from Chrome)"));
   if (R) { R.errors.forEach(err); R.warnings.forEach(warn); if (process.argv.includes("--verbose")) R.log.forEach(l => console.log("  " + l)); }
-  if (R && R.log) console.log(`page: ${R.log.length} phonics days checked, every game opened`);
+  if (R && R.log) console.log(`page: ${R.log.filter(l => / phonics: /.test(l)).length} phonics days checked, every game opened; ${R.log.filter(l => /rounds opened/.test(l)).length} book games opened`);
 }
 server.close();
 

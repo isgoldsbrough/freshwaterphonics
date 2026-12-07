@@ -491,7 +491,7 @@
   const wait = ms => new Promise(r => setTimeout(r, ms));
   const store = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
   const announce = t => { $("live").textContent = ""; setTimeout(() => { $("live").textContent = t; }, 50); };
-  const todayISO = () => { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
+  const todayISO = () => { const q = new URLSearchParams(location.search).get("today"); if (/^\d{4}-\d\d-\d\d$/.test(q || "")) return q; /* ?today=2026-12-22 previews a holiday; the site check uses it */ const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
   const formatDate = iso => new Date(iso + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "long" });
   const pic = (w, cls = "pic") => (w in PICS) ? `<img class="${cls}" src="pictures/${esc(w)}.svg" alt="${esc(w)}">` : `<span>${esc(w)}</span>`;
   // the words to say, inside quotes, become sky "say" lines
@@ -584,7 +584,9 @@
 
   // ---------- week strip, stale banner, half term ----------
   const today = todayISO();
-  const BR = IDX.break || null;
+  // holidays: "breaks" is a list (half term, Christmas); the older single "break" still works
+  const BRS = IDX.breaks || (IDX.break ? [IDX.break] : []);
+  const BR = BRS.find(b => today >= b.from && today <= b.to) || null;
   const inBreak = BR && today >= BR.from && today <= BR.to;
   const showHalf = inBreak;
   const weekEnd = new Date(W0.weekOf + "T00:00:00"); weekEnd.setDate(weekEnd.getDate() + 6);
@@ -641,7 +643,7 @@
   // ---------- tabs ----------
   const TABS = ["today", "maths", "half", "week", "term", "help"];
   const currentTab = () => TABS.find(t => $("tab-btn-" + t).getAttribute("aria-selected") === "true");
-  $("tab-btn-half").hidden = !showHalf;
+  $("tab-btn-half").hidden = !showHalf; if (BR && BR.tab) $("tab-btn-half").textContent = BR.tab;
   function selectTab(which) {
     TABS.forEach(t => { $("tab-btn-" + t).setAttribute("aria-selected", String(t === which)); $("panel-" + t).hidden = t !== which; });
     $("daypick-wrap").hidden = !((which === "today" || which === "maths") && !W.summary);
@@ -1137,13 +1139,17 @@
   function renderHalf() {
     if (!showHalf) return;
     const played = halfDone();
-    $("half-script").innerHTML = `<h2>Half term</h2><p class="quiet">${esc(BR.label)}. Back at school on ${esc(formatDate(BR.back))}.</p>
+    $("half-script").innerHTML = `<h2>${esc(BR.name || "Half term")}</h2><p class="quiet">${esc(BR.label)}. Back at school on ${esc(formatDate(BR.back))}.</p>
       <p style="margin-top:12px;max-width:60ch;">No new sounds until school starts them. Ten minutes on the days you feel like it, not every day, and stop while it is still going well.</p>
       <ol><li>Press Play on the recap and let it run: every sound on cards, a hunt, some blending, the tricky words.</li><li>Or pick one sound below for a five-minute go: find it, then blend it.</li><li>Finish with a book. Read any hard word to your child and keep going.</li></ol>${trickyHtml(TERM.tricky)}`;
     const recap = recapSession();
     const r = launcher(recap[1], { id: "half-recap", sticker: "★" }, { title: "Ten-minute recap", tag: "Every sound, a hunt, some blending, the tricky words. The page picks; you press Play.", list: recap });
     const m = launcher(termMaths(), { id: "half-maths", sticker: "★" }, { title: "Maths from the whole term", tag: "More or fewer, which matches, what comes next, how many." });
-    $("half-side").innerHTML = `<div class="hero"><div><p class="cue">The whole of Autumn 1 in one place: 20 sounds, 3 tricky words (I, is, the), matching, comparing, patterns and the numbers 1, 2 and 3.</p><p class="quiet" style="margin-top:8px;">${played.size ? `${played.size} of 20 sounds played on this computer.` : "Nothing is stored anywhere except a tick on this computer when a sound has been played."}</p></div></div>${r.html}${m.html}`;
+    // a holiday can list every book game so far ("books": true in index.json)
+    const books = BR.books ? [...new Map(IDX.weeks.filter(w => w.book).map(w => [w.book.file, w.book])).values()] : [];
+    const bookHtml = books.map(b => `<div class="launch book"><div class="pics"><span class="bk" aria-hidden="true">📖</span></div><div><span class="lab">book game</span><h3>${esc(b.title)}</h3><p class="tag">${esc(b.game)}</p></div><a class="play" href="${esc(b.file)}">Play</a></div>`).join("");
+    const nSounds = TERM.graphemes.length;
+    $("half-side").innerHTML = `<div class="hero"><div><p class="cue">${esc(BR.summary || "The whole of Autumn 1 in one place: 20 sounds, 3 tricky words (I, is, the), matching, comparing, patterns and the numbers 1, 2 and 3.")}</p><p class="quiet" style="margin-top:8px;">${played.size ? `${played.size} of ${nSounds} sounds played on this computer.` : "Nothing is stored anywhere except a tick on this computer when a sound has been played."}</p></div></div>${r.html}${m.html}${bookHtml}`;
     r.wire(); m.wire();
     $("half-grid").innerHTML = TERM.graphemes.map(x => soundTile(x, played.has(x.g))).join("");
     wireSounds($("half-grid"), "half-", g => { const s = halfDone(); s.add(g); store.set(halfKey, JSON.stringify([...s])); });
